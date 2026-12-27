@@ -1,3 +1,1 @@
-{"promocion": "apertura-premium", "precio_usd": 49, "actualizado": "2026-12-11",
- "lotes": [{"lote": 1, "total": 50, "tomados": 0, "hasta": "2027-02-15"},
-           {"lote": 2, "total": 50, "tomados": 0, "desde": "2027-02-16", "hasta": "2027-03-31"}]}
+{"promocion": "apertura-premium", "precio_usd": 49, "actualizado": "2026-12-26", "lotes": [{"lote": 1, "total": 100, "tomados": 0, "hasta": "2027-03-31"}]}
